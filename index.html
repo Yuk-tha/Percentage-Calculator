@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern percentage calculator for quick and accurate percentage calculations.">
+    <title>Percentify | Percentage Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+
+        <header class="app-header">
+            <div class="brand">
+                <div class="brand-icon">%</div>
+                <span>Percentify</span>
+            </div>
+            <p class="header-tag">SMART CALCULATIONS MADE SIMPLE</p>
+        </header>
+
+        <section class="hero">
+            <span class="eyebrow">YOUR EVERYDAY CALCULATOR</span>
+            <h1>Percentage Calculator</h1>
+            <p>Calculate percentages, compare values, and track changes with ease.</p>
+        </section>
+
+        <section class="calculator-grid">
+
+            <!-- Percentage of a Number -->
+            <article class="calculator-card">
+                <div class="card-heading">
+                    <div class="card-icon">%</div>
+                    <div>
+                        <h2>Percentage of a Number</h2>
+                        <p>Find a percentage of any value.</p>
+                    </div>
+                </div>
+
+                <form id="percentage-form">
+                    <div class="input-group">
+                        <label for="percentage-value">Percentage (%)</label>
+                        <input type="number" id="percentage-value"
+                            placeholder="e.g. 25" step="any" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="base-value">Number</label>
+                        <input type="number" id="base-value"
+                            placeholder="e.g. 200" step="any" required>
+                    </div>
+
+                    <button type="submit" class="calculate-btn">
+                        Calculate Result <span>→</span>
+                    </button>
+                </form>
+
+                <div class="result-box" id="percentage-result" aria-live="polite">
+                    <span class="result-label">RESULT</span>
+                    <h3 id="percentage-output">—</h3>
+                </div>
+            </article>
+
+            <!-- What Percentage -->
+            <article class="calculator-card">
+                <div class="card-heading">
+                    <div class="card-icon">÷</div>
+                    <div>
+                        <h2>What Percentage?</h2>
+                        <p>Find what percentage one value is of another.</p>
+                    </div>
+                </div>
+
+                <form id="what-percent-form">
+                    <div class="input-group">
+                        <label for="part-value">Part Value</label>
+                        <input type="number" id="part-value"
+                            placeholder="e.g. 50" step="any" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="whole-value">Total Value</label>
+                        <input type="number" id="whole-value"
+                            placeholder="e.g. 200" step="any" required>
+                    </div>
+
+                    <button type="submit" class="calculate-btn">
+                        Calculate Result <span>→</span>
+                    </button>
+                </form>
+
+                <div class="result-box" id="what-percent-result" aria-live="polite">
+                    <span class="result-label">RESULT</span>
+                    <h3 id="what-percent-output">—</h3>
+                </div>
+            </article>
+
+            <!-- Percentage Increase -->
+            <article class="calculator-card">
+                <div class="card-heading">
+                    <div class="card-icon">↗</div>
+                    <div>
+                        <h2>Percentage Increase</h2>
+                        <p>Calculate the increase between two values.</p>
+                    </div>
+                </div>
+
+                <form id="increase-form">
+                    <div class="input-group">
+                        <label for="increase-old">Original Value</label>
+                        <input type="number" id="increase-old"
+                            placeholder="e.g. 100" step="any" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="increase-new">New Value</label>
+                        <input type="number" id="increase-new"
+                            placeholder="e.g. 150" step="any" required>
+                    </div>
+
+                    <button type="submit" class="calculate-btn">
+                        Calculate Increase <span>→</span>
+                    </button>
+                </form>
+
+                <div class="result-box" id="increase-result" aria-live="polite">
+                    <span class="result-label">RESULT</span>
+                    <h3 id="increase-output">—</h3>
+                </div>
+            </article>
+
+            <!-- Percentage Decrease -->
+            <article class="calculator-card">
+                <div class="card-heading">
+                    <div class="card-icon">↘</div>
+                    <div>
+                        <h2>Percentage Decrease</h2>
+                        <p>Calculate the decrease between two values.</p>
+                    </div>
+                </div>
+
+                <form id="decrease-form">
+                    <div class="input-group">
+                        <label for="decrease-old">Original Value</label>
+                        <input type="number" id="decrease-old"
+                            placeholder="e.g. 200" step="any" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="decrease-new">New Value</label>
+                        <input type="number" id="decrease-new"
+                            placeholder="e.g. 150" step="any" required>
+                    </div>
+
+                    <button type="submit" class="calculate-btn">
+                        Calculate Decrease <span>→</span>
+                    </button>
+                </form>
+
+                <div class="result-box" id="decrease-result" aria-live="polite">
+                    <span class="result-label">RESULT</span>
+                    <h3 id="decrease-output">—</h3>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="info-section">
+            <div class="info-icon">i</div>
+            <div>
+                <h3>Quick Tip</h3>
+                <p>Percentage means a number or ratio expressed as a fraction of 100.</p>
+            </div>
+        </section>
+
+        <footer class="app-footer">
+            <p>Made with precision. Powered by Percentify.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
